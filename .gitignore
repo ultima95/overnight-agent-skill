@@ -1,0 +1,7 @@
+.DS_Store
+node_modules/
+*.log
+
+# Journals produced by the skill itself — never commit these
+NIGHT-LOG.md
+*-NIGHT-LOG.md
